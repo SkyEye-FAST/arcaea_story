@@ -328,6 +328,15 @@
                     "nodes": ["C-1", "C-2", "C-3", "C-4", "C-5", "C-6", "C-7", "C-8", "C-9", "C-10"],
                     "purchases": ["konzetsu"],
                     "spoilers": []
+                },
+                {
+                    "path": 104,
+                    "title": "Arknights",
+                    "type": "side",
+                    "characters": [102],
+                    "nodes": ["24-0", "24-1", "24-2", "24-3"],
+                    "purchases": ["arknights"],
+                    "spoilers": []
                 }
 
 			]

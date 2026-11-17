@@ -200,6 +200,12 @@
             "main": 24,
             "act": 4,
             "characterIcon": 23
-        }
+        },
+	{
+	   "storyType": 1,
+	   "main": 104,
+	   "act": 4,
+	   "characterIcon": 102
+	}
 	]
 }

@@ -1,0 +1,56 @@
+{
+	"entries": [{
+		"minor": 1,
+		"requiredPurchase": "arknights",
+		"storyType": "nvl",
+		"clearSongId": "hascome",
+		"clearCharaId": -1,
+		"charIcon1": 102,
+		"charIcon2": -1,
+		"alternatePrefix": "24",
+		"alternateSuffix": "0",
+		"storyCgPath": "app-data/story/cg/24-0-1.jpg",
+		"icon": "entry_arknights2"
+	},
+	{
+		"minor": 2,
+		"requiredPurchase": "arknights",
+		"requiredMinor": 1,
+		"storyType": "nvl",
+		"clearSongId": "speedoflight",
+		"clearCharaId": 102,
+        "charIcon1": 102,
+        "charIcon2": -1,
+		"alternatePrefix": "24",
+		"alternateSuffix": "1",
+		"icon": "entry_arknights"
+	},
+	{
+		"minor": 3,
+		"requiredPurchase": "arknights",
+		"requiredMinor": 2,
+		"storyType": "nvl",
+		"clearSongId": "somniomancer",
+		"clearCharaId": 102,
+        "charIcon1": 102,
+        "charIcon2": -1,
+		"alternatePrefix": "24",
+		"alternateSuffix": "2",
+		"storyCgPath": "app-data/story/cg/24-2.jpg",
+		"icon": "entry_arknights"
+	},
+	{
+		"minor": 4,
+		"requiredPurchase": "arknights",
+		"requiredMinor": 3,
+		"storyType": "nvl",
+		"clearSongId": "radiant",
+		"clearCharaId": 102,
+        "charIcon1": 102,
+        "charIcon2": -1,
+		"alternatePrefix": "24",
+		"alternateSuffix": "3",
+		"storyCgPath": "app-data/story/cg/24-3-1.jpg",
+		"icon": "entry_arknights"
+	}]
+}
